@@ -1,0 +1,141 @@
+ INFO  Accepting connections at http://localhost:4000
+ HTTP  1/19/2026 3:11:18 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:18 PM ::1 Returned 200 in 20 ms
+ HTTP  1/19/2026 3:11:18 PM ::1 GET /.well-known/appspecific/com.chrome.devtools.json
+ HTTP  1/19/2026 3:11:18 PM ::1 GET /assets/index-Dckkn5z0.js
+ HTTP  1/19/2026 3:11:18 PM ::1 Returned 200 in 3 ms
+ HTTP  1/19/2026 3:11:18 PM ::1 GET /assets/index-COcDBgFa.css
+ HTTP  1/19/2026 3:11:18 PM ::1 Returned 304 in 4 ms
+ HTTP  1/19/2026 3:11:18 PM ::1 Returned 304 in 7 ms
+ HTTP  1/19/2026 3:11:18 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:18 PM ::1 Returned 304 in 2 ms
+ HTTP  1/19/2026 3:11:18 PM ::1 GET /vite.svg
+ HTTP  1/19/2026 3:11:18 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:27 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:27 PM ::1 Returned 304 in 3 ms
+ HTTP  1/19/2026 3:11:27 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:27 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:28 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:28 PM ::1 Returned 304 in 2 ms
+ HTTP  1/19/2026 3:11:28 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:28 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:28 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:28 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:28 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:28 PM ::1 Returned 304 in 0 ms
+ HTTP  1/19/2026 3:11:28 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:28 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:28 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:28 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:28 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:28 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:28 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:28 PM ::1 Returned 304 in 0 ms
+ HTTP  1/19/2026 3:11:28 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:28 PM ::1 Returned 304 in 2 ms
+ HTTP  1/19/2026 3:11:28 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:28 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:30 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:30 PM ::1 Returned 304 in 2 ms
+ HTTP  1/19/2026 3:11:30 PM ::1 GET /assets/index-Dckkn5z0.js
+ HTTP  1/19/2026 3:11:30 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:30 PM ::1 GET /.well-known/appspecific/com.chrome.devtools.json
+ HTTP  1/19/2026 3:11:30 PM ::1 GET /assets/index-COcDBgFa.css
+ HTTP  1/19/2026 3:11:30 PM ::1 Returned 304 in 2 ms
+ HTTP  1/19/2026 3:11:30 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:30 PM ::1 GET /vite.svg
+ HTTP  1/19/2026 3:11:30 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:30 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:30 PM ::1 Returned 304 in 0 ms
+ HTTP  1/19/2026 3:11:30 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:30 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:30 PM ::1 GET /.well-known/appspecific/com.chrome.devtools.json
+ HTTP  1/19/2026 3:11:30 PM ::1 GET /assets/index-Dckkn5z0.js
+ HTTP  1/19/2026 3:11:30 PM ::1 GET /assets/index-COcDBgFa.css
+ HTTP  1/19/2026 3:11:30 PM ::1 Returned 304 in 0 ms
+ HTTP  1/19/2026 3:11:30 PM ::1 Returned 304 in 2 ms
+ HTTP  1/19/2026 3:11:30 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:30 PM ::1 GET /vite.svg
+ HTTP  1/19/2026 3:11:30 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:30 PM ::1 Returned 304 in 2 ms
+ HTTP  1/19/2026 3:11:30 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:35 PM ::1 GET /
+ HTTP  1/19/2026 3:11:35 PM ::1 Returned 200 in 2 ms
+ HTTP  1/19/2026 3:11:35 PM ::1 GET /assets/index-Dckkn5z0.js
+ HTTP  1/19/2026 3:11:35 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:35 PM ::1 GET /assets/index-COcDBgFa.css
+ HTTP  1/19/2026 3:11:35 PM ::1 Returned 304 in 0 ms
+ HTTP  1/19/2026 3:11:35 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:35 PM ::1 Returned 304 in 2 ms
+ HTTP  1/19/2026 3:11:35 PM ::1 GET /
+ HTTP  1/19/2026 3:11:35 PM ::1 Returned 304 in 2 ms
+ HTTP  1/19/2026 3:11:35 PM ::1 GET /assets/index-Dckkn5z0.js
+ HTTP  1/19/2026 3:11:35 PM ::1 GET /assets/index-COcDBgFa.css
+ HTTP  1/19/2026 3:11:35 PM ::1 Returned 304 in 2 ms
+ HTTP  1/19/2026 3:11:35 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:35 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:35 PM ::1 GET /vite.svg
+ HTTP  1/19/2026 3:11:35 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:35 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:11:43 PM ::1 POST /api/users
+ HTTP  1/19/2026 3:11:43 PM ::1 Returned 200 in 2 ms
+ HTTP  1/19/2026 3:11:43 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:11:43 PM ::1 Returned 200 in 1 ms
+ HTTP  1/19/2026 3:12:21 PM ::1 GET /
+ HTTP  1/19/2026 3:12:21 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:12:21 PM ::1 GET /assets/index-Dckkn5z0.js
+ HTTP  1/19/2026 3:12:21 PM ::1 GET /assets/index-COcDBgFa.css
+ HTTP  1/19/2026 3:12:21 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:12:21 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:12:21 PM ::1 GET /vite.svg
+ HTTP  1/19/2026 3:12:21 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:12:21 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:12:21 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:12:37 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:12:37 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:12:37 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:12:37 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:13:17 PM ::1 POST /api/users
+ HTTP  1/19/2026 3:13:17 PM ::1 Returned 200 in 1 ms
+ HTTP  1/19/2026 3:13:35 PM ::1 POST /api/users
+ HTTP  1/19/2026 3:13:35 PM ::1 Returned 200 in 0 ms
+ HTTP  1/19/2026 3:16:19 PM ::1 POST /api/users
+ HTTP  1/19/2026 3:16:19 PM ::1 Returned 200 in 1 ms
+ HTTP  1/19/2026 3:17:15 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:17:15 PM ::1 Returned 200 in 0 ms
+ HTTP  1/19/2026 3:17:15 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:17:15 PM ::1 Returned 304 in 0 ms
+ HTTP  1/19/2026 3:17:15 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:17:15 PM ::1 Returned 200 in 1 ms
+ HTTP  1/19/2026 3:17:23 PM ::1 GET /api/groups
+ HTTP  1/19/2026 3:17:23 PM ::1 Returned 200 in 1 ms
+ HTTP  1/19/2026 3:17:23 PM ::1 GET /api/groups
+ HTTP  1/19/2026 3:17:23 PM ::1 Returned 304 in 0 ms
+ HTTP  1/19/2026 3:17:23 PM ::1 GET /api/groups
+ HTTP  1/19/2026 3:17:23 PM ::1 Returned 200 in 1 ms
+ HTTP  1/19/2026 3:17:23 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:17:23 PM ::1 Returned 200 in 1 ms
+ HTTP  1/19/2026 3:17:23 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:17:23 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:17:23 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:17:23 PM ::1 Returned 200 in 1 ms
+ HTTP  1/19/2026 3:17:24 PM ::1 GET /api/roles
+ HTTP  1/19/2026 3:17:24 PM ::1 Returned 200 in 1 ms
+ HTTP  1/19/2026 3:17:24 PM ::1 GET /api/roles
+ HTTP  1/19/2026 3:17:24 PM ::1 Returned 304 in 1 ms
+ HTTP  1/19/2026 3:17:24 PM ::1 GET /api/roles
+ HTTP  1/19/2026 3:17:24 PM ::1 Returned 200 in 0 ms
+ HTTP  1/19/2026 3:17:25 PM ::1 GET /api/permissions
+ HTTP  1/19/2026 3:17:25 PM ::1 Returned 200 in 1 ms
+ HTTP  1/19/2026 3:17:25 PM ::1 GET /api/permissions
+ HTTP  1/19/2026 3:17:25 PM ::1 Returned 304 in 0 ms
+ HTTP  1/19/2026 3:17:25 PM ::1 GET /api/permissions
+ HTTP  1/19/2026 3:17:25 PM ::1 Returned 200 in 1 ms
+ HTTP  1/19/2026 3:17:25 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:17:25 PM ::1 Returned 200 in 1 ms
+ HTTP  1/19/2026 3:17:25 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:17:25 PM ::1 Returned 304 in 0 ms
+ HTTP  1/19/2026 3:17:25 PM ::1 GET /api/users
+ HTTP  1/19/2026 3:17:25 PM ::1 Returned 200 in 1 ms
+
+ INFO  Gracefully shutting down. Please wait...
